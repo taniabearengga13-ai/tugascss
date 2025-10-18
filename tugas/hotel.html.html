@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <link rel="stylesheet" href="style.css" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <title>Reservation Hotel Room</title>
+</head>
+
+<body>
+  <h1>Reservation Hotel Room</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Data</legend>
+
+      <p>
+        <label>1. Name</label><br />
+        <input type="text" name="name" />
+      </p>
+
+      <p>
+        <label>2. Gender</label><br />
+        <input type="text" name="gender" />
+      </p>
+
+      <p>
+        <label>3. Email Address</label><br />
+        <input type="text" name="email" />
+      </p>
+
+      <p>
+        <label>4. Trip Number</label><br />
+        <input type="text" name="trip_number" />
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Reservation Room Form</legend>
+
+      <p>
+        <label>1. Reservation Name</label><br />
+        <input type="text" name="reservation_name" />
+      </p>
+
+      <p>
+        <label>2. Booking Date</label><br />
+        <input type="text" name="booking_date" />
+      </p>
+
+      <p>
+        <label>3. Room Type</label><br />
+        <select name="room_type">
+          <option>Deluxe</option>
+          <option>Superior</option>
+          <option>Suite</option>
+        </select>
+      </p>
+
+      <p>
+        <label>4. Bed Type</label><br />
+        <select name="bed_type">
+          <option>Single bed</option>
+          <option>Double bed</option>
+          <option>King bed</option>
+        </select>
+      </p>
+
+      <p>
+        <label>5. Breakfast</label><br />
+        <label><input type="radio" name="breakfast" value="with" /> With Breakfast</label>
+        <label><input type="radio" name="breakfast" value="without" /> Without Breakfast</label>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Payment</legend>
+
+      <p>
+        <label>1. Check in date</label><br />
+        <input type="text" name="check_in" />
+      </p>
+
+      <p>
+        <label>2. Check out date</label><br />
+        <input type="text" name="check_out" />
+      </p>
+
+      <p>
+        <label>3. Payment Method</label><br />
+        <select name="payment_method">
+          <option>Cash</option>
+          <option>Credit Card</option>
+          <option>Transfer Bank</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <p>
+      <input type="submit" value="Submit" />
+    </p>
+  </form>
+</body>
+</html>
